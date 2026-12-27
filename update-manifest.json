@@ -1,7 +1,7 @@
 {
-  "version": "1.1.3",
+  "version": "1.1.4",
   "mandatory": true,
-  "release_notes": "Black background theme",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.1.3/XADRAN-Downloader-v1.1.3.zip",
-  "sha256": "da7d9eacdf3f9fdaca5f022743baf31b893e557bed80c8ed72c1d99c2374042d"
+  "release_notes": "White background theme",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.1.4/XADRAN-Downloader-v1.1.4.zip",
+  "sha256": "ec25d1e32531d7c01e61ed36612dc13a7beaa60f92a2c5330e9740765f87f496"
 }
