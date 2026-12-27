@@ -3,5 +3,5 @@
   "mandatory": true,
   "release_notes": "Mandatory update lock fix, scoped overlay and closable success screen",
   "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.0.1/XADRAN-Downloader-v1.0.1.zip",
-  "sha256": "e8cf934301e547f5e3a3d4662438a3e9882be1b133ef5efd5c794ed763f8aa13"
+  "sha256": "e8cf934301e547f5e5a3d4662438a3e9882be1b133ef5efd5c794ed763f8aa13"
 }
