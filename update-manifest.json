@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "mandatory": true,
-  "release_notes": "Automatic restart now uses the native Windows launcher",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.0.8/XADRAN-Downloader-v1.0.8.zip",
-  "sha256": "9f7c2287f4682e886eead5fc28d9fc0a6e3fdebc512631e73abbb6be4aadd4f1"
+  "release_notes": "Dark background theme for the latest interface",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.0.9/XADRAN-Downloader-v1.0.9.zip",
+  "sha256": "107399377ca379103d8ab5be0f7ba423d23f3279bb28312c3ed828b1aff23a10"
 }
