@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "mandatory": true,
-  "release_notes": "One-click install with bundled portable Python runtime",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.2.0/XADRAN-Downloader-v1.2.0.zip",
-  "sha256": "fca7790fa16dc1636bc76bcd2fb18f6dd539bf9e117acafb77db39d9c542b8ee"
+  "release_notes": "White background theme with bundled portable runtime",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.2.1/XADRAN-Downloader-v1.2.1.zip",
+  "sha256": "a8bb68613ca2178bd6bd426547f486f3f189e7151e81faffbdcdb7bce93dcec3"
 }
