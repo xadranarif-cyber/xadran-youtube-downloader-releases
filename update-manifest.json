@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "mandatory": true,
-  "release_notes": "Scoped mandatory update overlay, closable success screen and reliable manifest URL",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.0.2/XADRAN-Downloader-v1.0.2.zip",
-  "sha256": "29c6697c13bb9f0e8eae049430a7edded0aca6b2cab7be69902ea3c6d4ac1bed"
+  "release_notes": "Black application background and update-lock fixes",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.0.3/XADRAN-Downloader-v1.0.3.zip",
+  "sha256": "da5a85683eed40630e043e1a86fd3f74f742ff76dbc62e2082cb6961e22de8f2"
 }
