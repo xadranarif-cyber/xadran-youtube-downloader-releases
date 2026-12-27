@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "mandatory": true,
-  "release_notes": "Automatic restart fixed after installing a mandatory update",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.0.7/XADRAN-Downloader-v1.0.7.zip",
-  "sha256": "0fb2844303e8311a7fcc68d54a2781ffc69c3e58286258b1d94f6a80febad08b"
+  "release_notes": "Automatic restart now uses the native Windows launcher",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.0.8/XADRAN-Downloader-v1.0.8.zip",
+  "sha256": "9f7c2287f4682e886eead5fc28d9fc0a6e3fdebc512631e73abbb6be4aadd4f1"
 }
