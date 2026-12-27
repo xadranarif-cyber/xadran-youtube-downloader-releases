@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "mandatory": true,
-  "release_notes": "Black application background and update-lock fixes",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.0.3/XADRAN-Downloader-v1.0.3.zip",
-  "sha256": "da5a85683eed40630e043e1a86fd3f74f742ff76dbc62e2082cb6961e22de8f2"
+  "release_notes": "Silent launcher, automatic restart and update progress state",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.0.4/XADRAN-Downloader-v1.0.4.zip",
+  "sha256": "a2438789a89a7230ec6d6ff2d2deed4b1b88b66e25105ff2a97e077f98776265"
 }
