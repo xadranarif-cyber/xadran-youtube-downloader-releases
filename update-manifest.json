@@ -2,6 +2,6 @@
   "version": "1.0.0",
   "mandatory": true,
   "release_notes": "Initial XADRAN Downloader release with verified updates",
-  "package_url": "https://raw.githubusercontent.com/xadranarif-cyber/xadran-youtube-downloader-releases/main/XADRAN-Downloader-v1.0.0.zip",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.0.0/XADRAN-Downloader-v1.0.0.zip",
   "sha256": "6fb59f86268417385d513c8e64fce43c3d4f67532cb61948777e785d7b43b3af"
 }
