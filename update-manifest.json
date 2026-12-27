@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "mandatory": true,
-  "release_notes": "White background with softer rounded-style cards, fields and buttons",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.0.6/XADRAN-Downloader-v1.0.6.zip",
-  "sha256": "202e2554b880b6552d815b9f604e59981a9813f1a1a3b2b6fcc076b4a36146fc"
+  "release_notes": "Automatic restart fixed after installing a mandatory update",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.0.7/XADRAN-Downloader-v1.0.7.zip",
+  "sha256": "0fb2844303e8311a7fcc68d54a2781ffc69c3e58286258b1d94f6a80febad08b"
 }
