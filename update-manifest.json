@@ -1,8 +1,8 @@
 {
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v2.1.0/XADRAN-Downloader-v2.1.0.zip",
-  "version": "2.1.0",
-  "mandatory": true,
-  "release_notes": "Legacy migration release; new updates use the separate code-only repository",
-  "sha256": "62e94ff729d41a912b92b8818bdc1466711795d1e75b98d676995b8829edf0bd",
-  "package_type": "full"
+  "release_notes": "Full installer; future updates use separate code-only repository",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v2.1.3/XADRAN-Downloader-v2.1.3.zip",
+  "package_type": "full",
+  "version": "2.1.3",
+  "sha256": "bab9fe93c419a15b3aadaa9772603e67ee9a18d8128a48ebd7f8504cb115d786",
+  "mandatory": true
 }
