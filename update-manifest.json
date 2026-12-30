@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
+  "version": "2.0.0",
   "mandatory": true,
-  "release_notes": "Full installer bootstrap for the separate code-only update channel",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v1.2.2/XADRAN-Downloader-v1.2.2.zip",
-  "sha256": "30230ecb13cd7d5dfc2e058759ff1c0d0fc76f8d3fbcce1412a1251b30a069b6"
+  "release_notes": "Bundled XADRAN web downloader installer with portable Python, FFmpeg and Node.js.",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v2.0.0/XADRAN-Downloader-v1.0.0.zip",
+  "sha256": "df8885f11f7031905a716559506083072a2e556c902936b2a2bd9a5ca164b16c"
 }
