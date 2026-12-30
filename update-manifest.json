@@ -1,8 +1,8 @@
 {
-  "release_notes": "White workspace UI code-only update; bundled runtimes preserved",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v2.1.0/XADRAN-Downloader-v2.1.0.zip",
+  "version": "2.1.0",
   "mandatory": true,
-  "sha256": "731881b76d7023e53593fcaed29d56b350d8bfe33aa046f7333318a040b3b844",
-  "package_type": "code-only",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-releases/releases/download/v2.0.2/XADRAN-Downloader-v2.0.2-code.zip",
-  "version": "2.0.2"
+  "release_notes": "Legacy migration release; new updates use the separate code-only repository",
+  "sha256": "62e94ff729d41a912b92b8818bdc1466711795d1e75b98d676995b8829edf0bd",
+  "package_type": "full"
 }
